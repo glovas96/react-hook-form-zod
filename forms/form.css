@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 1rem; }
+form label { display: block; margin-bottom: 0.75rem; }
+input { display: block; padding: 0.35rem; width: 16rem; }
+.err { color: #a00; font-size: 0.85rem; }
+.ok { color: #060; }
